@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest==9.2.0
+pytest-cov==7.1.0
+radon==6.0.1
+pylint==4.2.0
+flake8==7.5.0
+bandit==1.9.4
+line_profiler==5.1.0
+pip-audit

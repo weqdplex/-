@@ -1,0 +1,20 @@
+         2552081 function calls in 2.052 seconds
+
+   Ordered by: cumulative time
+   List reduced from 30 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.009    0.009    2.052    2.052 analyzer_v1.py:259(run)
+        1    0.545    0.545    1.308    1.308 analyzer_v1.py:6(load_data)
+   206401    0.433    0.000    0.732    0.000 csv.py:112(__next__)
+   206402    0.192    0.000    0.195    0.000 {built-in method builtins.next}
+  1310160    0.136    0.000    0.136    0.000 {method 'append' of 'list' objects}
+        3    0.117    0.039    0.117    0.039 {method 'sort' of 'list' objects}
+        1    0.052    0.052    0.115    0.115 analyzer_v1.py:129(find_outliers_population)
+        1    0.047    0.047    0.108    0.108 analyzer_v1.py:109(find_outliers_rooms)
+        1    0.045    0.045    0.103    0.103 analyzer_v1.py:89(find_outliers_income)
+        1    0.091    0.091    0.091    0.091 analyzer_v1.py:171(aggregate_by_age_group)
+        1    0.076    0.076    0.076    0.076 analyzer_v1.py:149(aggregate_by_proximity)
+        1    0.065    0.065    0.065    0.065 analyzer_v1.py:213(build_summary)
+
+

@@ -1,0 +1,19 @@
+analyzer_v1.py
+    F 213:0 build_summary - C (19)
+    F 171:0 aggregate_by_age_group - C (11)
+    F 149:0 aggregate_by_proximity - B (8)
+    F 49:0 stats_income - B (7)
+    F 69:0 stats_value - B (7)
+    F 89:0 find_outliers_income - B (7)
+    F 109:0 find_outliers_rooms - B (7)
+    F 129:0 find_outliers_population - B (7)
+    F 6:0 load_data - B (6)
+    F 25:0 fill_missing_bedrooms - A (5)
+    F 201:0 count_anomalies - A (5)
+    F 280:0 main - A (4)
+    F 39:0 compute_median - A (3)
+    F 252:0 shares - A (2)
+    F 259:0 run - A (1)
+
+15 blocks (classes, functions, methods) analyzed.
+Average complexity: B (6.6)

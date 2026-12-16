@@ -1,0 +1,12 @@
+E       assert 33 == 33.33
+
+tests/test_v1_defects.py:44: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_v1_defects.py::test_fill_missing_mean - assert 36.666666666...
+FAILED tests/test_v1_defects.py::test_median_unsorted_odd - assert 1 == 2
+FAILED tests/test_v1_defects.py::test_median_even - assert 3.5 == 2.5
+FAILED tests/test_v1_defects.py::test_min_value_per_group - assert 0 == 500001
+FAILED tests/test_v1_defects.py::test_population_outliers_use_population - As...
+FAILED tests/test_v1_defects.py::test_anomalies_cap - assert 0 == 1
+FAILED tests/test_v1_defects.py::test_share_precision - assert 33 == 33.33
+7 failed in 0.03s

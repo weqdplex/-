@@ -1,0 +1,13 @@
+analyzer_v1.py:
+    h1: 15
+    h2: 187
+    N1: 131
+    N2: 262
+    vocabulary: 202
+    length: 393
+    calculated_length: 1469.872622933116
+    volume: 3009.6771127214556
+    difficulty: 10.508021390374331
+    effort: 31625.751478597114
+    time: 1756.9861932553952
+    bugs: 1.0032257042404853

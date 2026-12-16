@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/proj
+plugins: platformdirs-4.13.0, cov-7.1.0
+collecting ... collected 11 items
+tests/test_analyzer.py::test_fill_missing_uses_non_null_mean PASSED      [  9%]
+tests/test_analyzer.py::test_describe_median_even_count PASSED           [ 18%]
+tests/test_analyzer.py::test_iqr_bounds PASSED                           [ 27%]
+tests/test_analyzer.py::test_find_outliers_detects_extreme PASSED        [ 36%]
+tests/test_analyzer.py::test_aggregate_min_is_real_minimum PASSED        [ 45%]
+tests/test_analyzer.py::test_anomalies_cover_cap_values PASSED           [ 54%]
+tests/test_analyzer.py::test_age_group_boundaries PASSED                 [ 63%]
+tests/test_analyzer.py::test_shares_not_truncated PASSED                 [ 72%]
+tests/test_analyzer.py::test_summary_tiers PASSED                        [ 81%]
+tests/test_analyzer.py::test_load_data_empty PASSED                      [ 90%]
+tests/test_analyzer.py::test_run_on_real_dataset PASSED                  [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+Name             Stmts   Miss  Cover   Missing
+----------------------------------------------
+analyzer_v2.py      58      4    93%   138-140, 144
+----------------------------------------------
+TOTAL               58      4    93%
+============================== 11 passed in 0.67s ==============================

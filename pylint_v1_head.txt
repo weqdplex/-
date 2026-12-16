@@ -1,0 +1,12 @@
+************* Module analyzer_v1
+analyzer_v1.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
+analyzer_v1.py:8:8: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+analyzer_v1.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
+analyzer_v1.py:39:0: C0116: Missing function or method docstring (missing-function-docstring)
+analyzer_v1.py:43:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+analyzer_v1.py:49:0: C0116: Missing function or method docstring (missing-function-docstring)
+analyzer_v1.py:62:8: R1730: Consider using 'mn = min(mn, v)' instead of unnecessary if block (consider-using-min-builtin)
+analyzer_v1.py:64:8: R1731: Consider using 'mx = max(mx, v)' instead of unnecessary if block (consider-using-max-builtin)
+analyzer_v1.py:69:0: C0116: Missing function or method docstring (missing-function-docstring)
+analyzer_v1.py:82:8: R1730: Consider using 'mn = min(mn, v)' instead of unnecessary if block (consider-using-min-builtin)
+analyzer_v1.py:84:8: R1731: Consider using 'mx = max(mx, v)' instead of unnecessary if block (consider-using-max-builtin)

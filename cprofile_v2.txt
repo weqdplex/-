@@ -1,0 +1,20 @@
+         40951 function calls (39991 primitive calls) in 0.226 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1165 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.226    0.226 analyzer_v2.py:117(run)
+        1    0.000    0.000    0.129    0.129 analyzer_v2.py:17(load_data)
+        1    0.000    0.000    0.129    0.129 readers.py:349(read_csv)
+        1    0.000    0.000    0.129    0.129 readers.py:258(_read)
+        1    0.000    0.000    0.126    0.126 readers.py:1934(read)
+        1    0.115    0.115    0.121    0.121 c_parser_wrapper.py:226(read)
+        2    0.000    0.000    0.046    0.023 analyzer_v2.py:56(aggregate_by)
+        2    0.000    0.000    0.040    0.020 generic.py:2110(aggregate)
+        2    0.000    0.000    0.033    0.016 apply.py:279(agg)
+        2    0.000    0.000    0.033    0.016 apply.py:503(agg_dict_like)
+        2    0.000    0.000    0.033    0.016 apply.py:1644(agg_or_apply_dict_like)
+        2    0.000    0.000    0.030    0.015 apply.py:513(compute_dict_like)
+
+

@@ -1,0 +1,53 @@
+Timer unit: 0.001 s
+
+Total time: 3.85237 s
+File: /home/claude/proj/analyzer_v1.py
+Function: load_data at line 6
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+     6                                           def load_data(path):
+     7         1          0.0      0.0      0.0      assert path.endswith(".csv")
+     8         1          0.0      0.0      0.0      f = open(path, encoding="utf-8")
+     9         1          0.0      0.0      0.0      reader = csv.DictReader(f)
+    10         1          0.0      0.0      0.0      rows = []
+    11    206401       1430.6      0.0     37.1      for r in reader:
+    12    206400         51.2      0.0      1.3          row = {}
+    13   2270400        556.1      0.0     14.4          for k in r:
+    14   2064000        485.3      0.0     12.6              if k == "ocean_proximity":
+    15    206400         61.6      0.0      1.6                  row[k] = r[k]
+    16                                                       else:
+    17   1857600        490.5      0.0     12.7                  if r[k] == "":
+    18      2070          0.6      0.0      0.0                      row[k] = None
+    19                                                           else:
+    20   1855530        721.5      0.0     18.7                      row[k] = float(r[k])
+    21    206400         55.1      0.0      1.4          rows.append(row)
+    22         1          0.0      0.0      0.0      return rows
+
+Total time: 0.619162 s
+File: /home/claude/proj/analyzer_v1.py
+Function: aggregate_by_proximity at line 149
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+   149                                           def aggregate_by_proximity(rows):
+   150         1          0.0      0.0      0.0      stats = {}
+   151    206401         53.4      0.0      8.6      for r in rows:
+   152    206400         62.3      0.0     10.1          key = r["ocean_proximity"]
+   153    206400         58.5      0.0      9.5          if key not in stats:
+   154        10          0.0      0.0      0.0              stats[key] = {"count": 0, "sum_value": 0, "min_value": 0,
+   155         5          0.0      0.0      0.0                            "max_value": 0, "sum_income": 0}
+   156    206400         68.7      0.0     11.1          stats[key]["count"] += 1
+   157    206400         54.6      0.0      8.8          if r["median_house_value"] is not None:
+   158    206400         64.1      0.0     10.4              stats[key]["sum_value"] += r["median_house_value"]
+   159    206400         66.9      0.0     10.8              if r["median_house_value"] < stats[key]["min_value"]:
+   160                                                           stats[key]["min_value"] = r["median_house_value"]
+   161    206400         59.6      0.0      9.6              if r["median_house_value"] > stats[key]["max_value"]:
+   162        19          0.0      0.0      0.0                  stats[key]["max_value"] = r["median_house_value"]
+   163    206400         59.5      0.0      9.6          if r["median_income"] is not None:
+   164    206400         71.6      0.0     11.6              stats[key]["sum_income"] += r["median_income"]
+   165         6          0.0      0.0      0.0      for key in stats:
+   166         5          0.0      0.0      0.0          stats[key]["avg_value"] = stats[key]["sum_value"] / stats[key]["count"]
+   167         5          0.0      0.0      0.0          stats[key]["avg_income"] = stats[key]["sum_income"] / stats[key]["count"]
+   168         1          0.0      0.0      0.0      return stats
+

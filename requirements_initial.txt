@@ -1,0 +1,7 @@
+pandas==1.5.3
+numpy==1.21.6
+matplotlib==3.5.3
+pillow==9.2.0
+requests==2.27.1
+urllib3==1.26.5
+certifi==2021.10.8

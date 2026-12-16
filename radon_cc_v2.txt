@@ -1,0 +1,17 @@
+analyzer_v2.py
+    F 102:0 build_summary - A (3)
+    F 136:0 main - A (3)
+    F 17:0 load_data - A (2)
+    F 112:0 shares - A (2)
+    F 117:0 run - A (2)
+    F 25:0 fill_missing - A (1)
+    F 32:0 describe_column - A (1)
+    F 42:0 iqr_bounds - A (1)
+    F 49:0 find_outliers - A (1)
+    F 56:0 aggregate_by - A (1)
+    F 69:0 age_group - A (1)
+    F 75:0 count_anomalies - A (1)
+    F 85:0 segment_masks - A (1)
+
+13 blocks (classes, functions, methods) analyzed.
+Average complexity: A (1.5384615384615385)
